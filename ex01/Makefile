@@ -1,7 +1,7 @@
 NAME = Span
 CC = c++
 FLAGS = -g -Wall -Werror -Wextra -std=c++98
-SRCS = main.cpp
+SRCS = main.cpp Span.cpp
 OBJS_DIR = objs
 OBJS = ${SRCS:%.cpp=$(OBJS_DIR)/%.o}
 
