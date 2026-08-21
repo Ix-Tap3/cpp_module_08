@@ -6,7 +6,7 @@
 /*   By: pcaplat </var/spool/mail/pcaplat>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/20 11:43:27 by pcaplat           #+#    #+#             */
-/*   Updated: 2026/08/20 12:13:04 by pcaplat          ###   ########.fr       */
+/*   Updated: 2026/08/21 12:04:21 by pcaplat          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,10 +28,21 @@ public:
 
 	Span	&operator=	( Span const & );
 
+	int	getMin( void ) const;
+	int	getMax( void ) const;
+
 	void	addNumber( int );
+	void	addNumberRange( std::vector<int>::iterator, std::vector<int>::iterator );
 	void	displaySpan( void ) const;
+	int		shortestSpan( void ) const;
+	int		longestSpan( void ) const;
 
 	class OutOfBoundException:	public std::exception
+	{
+		const char	*what( void ) const throw();
+	};
+
+	class EmptyVectorProvidedException:	public std::exception
 	{
 		const char	*what( void ) const throw();
 	};
