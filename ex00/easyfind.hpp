@@ -21,12 +21,6 @@ public:
 	const char	*what( void ) const throw() { return "No matching value was found."; }
 };
 
-class NotAContainerException:	public std::exception
-{
-public:
-	const char	*what( void ) const throw() { return "Error: Invalid type T provided."; }
-};
-
 template <typename T> void	easyfind( T &container, int val )
 {
 	typename T::iterator	it;
