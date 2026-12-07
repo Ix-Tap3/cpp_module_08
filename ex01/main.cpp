@@ -59,7 +59,7 @@ int	main( void )
 	}
 	{
 		std::cout << "========== Test 3 ==========" << std::endl;
-		Span				sp(5000);
+		Span				sp(15000);
 		Span				invSpan(10);
 		std::vector<int>	vect;
 
@@ -67,7 +67,7 @@ int	main( void )
 		invSpan.addNumber(1);
 		invSpan.addNumber(23);
 		invSpan.addNumber(54);
-		for (int i = 0; i < 5000; i++)
+		for (int i = 0; i < 15000; i++)
 			vect.push_back(std::rand());
 		try
 		{
